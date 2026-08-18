@@ -1,0 +1,135 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #d8b98d;
+  color: #3b2417;
+  line-height: 1.6;
+}
+
+.label {
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 12px;
+  color: #3b2417;
+}
+
+a { color: #3b2417; }
+
+nav.tabs {
+  border-bottom: 1px solid #c8a97e;
+  padding: 12px 30px;
+}
+
+nav.tabs a {
+  margin-right: 18px;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+nav.tabs a:hover { text-decoration: underline; }
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.hero { padding-top: 40px; padding-bottom: 20px; }
+.hero h1 { font-size: 3rem; margin: 0 0 6px 0; }
+.hero .equation { font-family: Arial, Helvetica, sans-serif; margin: 10px 0 20px 0; }
+.hero p.tagline { max-width: 600px; font-style: italic; color: #3b2417; }
+
+.divider { border-top: 1px dashed #c8a97e; margin: 20px 0; }
+
+.section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; }
+.section-head .num { font-family: Arial, Helvetica, sans-serif; color: #3b2417; font-size: 1.8rem; font-weight: bold; }
+.section-head h2 { font-size: 1.6rem; margin: 0; }
+
+.mission-box {
+  border: 1px solid #c8a97e;
+  padding: 20px 24px;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+.card {
+  display: block;
+  text-decoration: none;
+  color: #3b2417;
+  border: 1px solid #c8a97e;
+  padding: 16px;
+}
+.card:hover { background: #c9a877; }
+.card .idx { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #3b2417; margin-bottom: 6px; }
+.card h3 { font-size: 1.05rem; margin: 0 0 6px 0; }
+.card .def { font-size: 0.85rem; color: #3b2417; margin-bottom: 14px; }
+.card .footer-row { display: flex; justify-content: space-between; border-top: 1px solid #c9a877; padding-top: 8px; font-size: 11px; }
+.card .count { font-family: Arial, Helvetica, sans-serif; text-transform: uppercase; color: #3b2417; }
+.card .count.has { color: #3b2417; }
+.card .go { font-family: Arial, Helvetica, sans-serif; }
+.clipping {
+  border: 1px solid #c8a97e;
+  padding: 24px;
+}
+.byline { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #3b2417; margin-bottom: 10px; text-transform: uppercase; }
+.article-links { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.article-links a {
+  font-family: Arial, Helvetica, sans-serif; font-size: 11px; text-transform: uppercase;
+  border: 1px solid #c8a97e; padding: 6px 10px; text-decoration: none;
+}
+.article-links a:hover { background: #c9a877; }
+
+.credit-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+.credit {
+  border: 1px solid #c8a97e;
+  padding: 16px 10px;
+  text-align: center;
+}
+.credit .initials {
+  width: 50px; height: 50px; margin: 0 auto 10px;
+  border-radius: 50%; background: #c9a877; color: #3b2417;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Arial, Helvetica, sans-serif; font-size: 1rem; border: 1px solid #c8a97e;
+}
+.credit .name { font-size: 0.9rem; font-weight: bold; }
+.article-block { border: 1px solid #c8a97e; padding: 24px; margin-bottom: 30px; }
+.article-block h3 { font-size: 1.4rem; margin: 0 0 4px 0; }
+.article-eyebrow { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #3b2417; text-transform: uppercase; margin-bottom: 6px; }
+.article-block p { margin: 0 0 14px 0; text-align: justify; }
+.article-block p:last-child { margin-bottom: 0; }
+
+.moral-box { margin-top: 20px; border: 1px solid #3b2417; padding: 16px 20px; }
+.moral-box .m-label { font-family: Arial, Helvetica, sans-serif; font-size: 11px; text-transform: uppercase; margin-bottom: 6px; display: block; }
+.verse { font-style: italic; text-align: right; margin-top: 8px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; }
+
+.poem-body { font-style: italic; }
+.poem-body .stanza { margin-bottom: 18px; }
+.poem-body .stanza p { margin: 0; text-align: left; }
+
+.subheading { font-size: 1.05rem; margin: 20px 0 10px 0; border-bottom: 2px solid #3b2417; display: inline-block; padding-bottom: 3px; }
+
+.empty-state { text-align: center; padding: 40px 20px; border: 1px dashed #c8a97e; }
+.empty-state .stamp { font-family: Arial, Helvetica, sans-serif; border: 2px solid #3b2417; padding: 8px 18px; display: inline-block; margin-bottom: 14px; color: #3b2417; }
+.empty-state p { color: #3b2417; max-width: 400px; margin: 0 auto; }
+
+.back-link { display: inline-block; margin-bottom: 24px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid #c8a97e; }
+.back-link:hover { border-color: #3b2417; }
+
+.crumbs { font-family: Arial, Helvetica, sans-serif; font-size: 11px; text-transform: uppercase; color: #3b2417; margin-bottom: 8px; }
+.crumbs a { color: #3b2417; text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+footer { text-align: center; padding: 30px 20px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #3b2417; border-top: 1px solid #c8a97e; }
